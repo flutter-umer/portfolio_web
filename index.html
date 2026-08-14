@@ -1,0 +1,719 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- ── SEO ──────────────────────────────────────────── -->
+  <title>Muhammad Umer Nadeem | Flutter Developer & Software Engineer</title>
+  <meta name="description"
+    content="Muhammad Umer Nadeem — Flutter Developer & Software Engineer building scalable, modern cross-platform mobile applications using Flutter, Dart, Firebase, REST APIs, Clean Architecture, and Spring Boot." />
+  <meta name="keywords"
+    content="Flutter Developer, Software Engineer, Flutter, Dart, Firebase, REST APIs, Clean Architecture, Riverpod, BLoC, Spring Boot, Mobile Development, Android, iOS" />
+  <meta name="author" content="Muhammad Umer Nadeem" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://flutter-umer.github.io/" />
+
+  <!-- ── Open Graph ───────────────────────────────────── -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Muhammad Umer Nadeem | Flutter Developer & Software Engineer" />
+  <meta property="og:description"
+    content="Building scalable, modern mobile applications with Flutter, Firebase, REST APIs and Clean Architecture." />
+  <meta property="og:image" content="assets/images/profile/photo.jpg" />
+  <meta property="og:url" content="https://flutter-umer.github.io/" />
+
+  <!-- ── Twitter Card ─────────────────────────────────── -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Muhammad Umer Nadeem | Flutter Developer" />
+  <meta name="twitter:description"
+    content="Flutter Developer & Software Engineer — building modern cross-platform mobile applications." />
+
+  <!-- ── Theme Color ──────────────────────────────────── -->
+  <meta name="theme-color" content="#0A0A0A" />
+
+  <!-- ── Favicon ──────────────────────────────────────── -->
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230A0A0A'/%3E%3Ctext x='50%25' y='50%25' font-family='Manrope,Inter,sans-serif' font-size='14' font-weight='800' fill='%23E91E63' text-anchor='middle' dominant-baseline='central'%3EUN%3C/text%3E%3C/svg%3E" />
+
+  <!-- ── Google Fonts ─────────────────────────────────── -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Manrope:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet" />
+
+  <!-- ── Tailwind CSS ─────────────────────────────────── -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'Manrope', 'system-ui', 'sans-serif'],
+            display: ['Manrope', 'Inter', 'system-ui', 'sans-serif'],
+          },
+          colors: {
+            cyan: {
+              DEFAULT: '#00E5FF',
+              dim: '#00BCD4',
+              dark: '#0097A7',
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- ── Devicon (Technology Icons) ───────────────────── -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/devicon.min.css" />
+
+  <!-- ── Font Awesome 6 ───────────────────────────────── -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.2/css/all.min.css" />
+
+  <!-- ── Custom Styles ────────────────────────────────── -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body class="antialiased">
+
+  <!-- ── Scroll Progress ──────────────────────────────── -->
+  <div id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- ══════════════════════════════════════════════════════
+       NAVIGATION
+  ══════════════════════════════════════════════════════ -->
+  <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300" role="navigation"
+    aria-label="Main navigation">
+    <div class="max-w-7xl mx-auto px-5 lg:px-8">
+      <div class="flex items-center justify-between h-[68px]">
+
+        <!-- Logo -->
+        <a href="#home" class="nav-logo" aria-label="Muhammad Umer Nadeem — Home">
+          Umer <span>Nadeem</span>
+        </a>
+
+        <!-- Desktop Nav -->
+        <div class="hidden lg:flex items-center gap-7">
+          <a href="#home" class="nav-link" aria-label="Go to Home">Home</a>
+          <a href="#about" class="nav-link" aria-label="Go to About">About</a>
+          <a href="#services" class="nav-link" aria-label="Go to Services">Services</a>
+          <a href="#skills" class="nav-link" aria-label="Go to Skills">Skills</a>
+          <a href="#projects" class="nav-link" aria-label="Go to Projects">Projects</a>
+          <a href="#experience" class="nav-link" aria-label="Go to Experience">Experience</a>
+          <a href="#contact" class="nav-link" aria-label="Go to Contact">Contact</a>
+        </div>
+
+        <!-- Desktop Right -->
+        <div class="hidden lg:flex items-center gap-3">
+          <button class="theme-toggle" id="theme-toggle-desktop" aria-label="Toggle color theme">
+            <i class="fas fa-moon theme-icon" aria-hidden="true"></i>
+          </button>
+        </div>
+
+        <!-- Mobile Right -->
+        <div class="flex lg:hidden items-center gap-2">
+          <button class="theme-toggle" id="theme-toggle-mobile" aria-label="Toggle color theme">
+            <i class="fas fa-moon theme-icon" aria-hidden="true"></i>
+          </button>
+          <button id="hamburger" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-menu">
+            <i class="fas fa-bars ham-icon-open" aria-hidden="true"></i>
+            <i class="fas fa-xmark ham-icon-close" aria-hidden="true"></i>
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </nav>
+
+  <!-- ── Mobile Menu Overlay -->
+  <div id="mobile-overlay" class="hidden" aria-hidden="true"></div>
+
+  <!-- ── Mobile Menu -->
+  <div id="mobile-menu" class="menu-closed" role="dialog" aria-label="Mobile navigation menu">
+    <p class="text-xs font-bold uppercase tracking-widest mb-4" style="color:var(--text-muted)">Navigation</p>
+    <a href="#home" class="mobile-nav-link nav-link">Home</a>
+    <a href="#about" class="mobile-nav-link nav-link">About</a>
+    <a href="#services" class="mobile-nav-link nav-link">Services</a>
+    <a href="#skills" class="mobile-nav-link nav-link">Skills</a>
+    <a href="#projects" class="mobile-nav-link nav-link">Projects</a>
+    <a href="#experience" class="mobile-nav-link nav-link">Experience</a>
+    <a href="#contact" class="mobile-nav-link nav-link">Contact</a>
+    <div class="mt-auto pt-6 border-t" style="border-color:var(--border-subtle)">
+      <button class="theme-toggle w-full justify-center gap-2 text-sm font-medium" style="width:100%; height:44px"
+        id="theme-toggle-mobile2" aria-label="Toggle color theme">
+        <i class="fas fa-moon theme-icon" aria-hidden="true"></i>
+        <span class="ml-2" style="color:var(--text-secondary)">Toggle Theme</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════════════════════════════
+       HERO
+  ══════════════════════════════════════════════════════ -->
+  <section id="home" class="section-wrapper relative min-h-screen flex items-center" aria-label="Hero section">
+
+    <!-- Background effects -->
+    <div class="absolute inset-0 bg-dots" aria-hidden="true"></div>
+    <div class="glow-orb glow-orb-cyan absolute"
+      style="width:600px;height:600px;top:-100px;right:-100px;animation-duration:10s;" aria-hidden="true"></div>
+    <div class="glow-orb glow-orb-blue absolute"
+      style="width:500px;height:500px;bottom:-50px;left:-80px;animation-duration:14s;animation-delay:-4s;"
+      aria-hidden="true"></div>
+
+    <div class="section-inner relative z-10 w-full">
+      <div class="flex flex-col-reverse lg:flex-row items-center gap-12 lg:gap-16 lg:min-h-[80vh] py-20 lg:py-0">
+
+        <!-- ── Left: Text Content ──────────────────────── -->
+        <div class="flex-1 text-center lg:text-left">
+
+          <div class="hero-animate" style="animation-delay: 0s;">
+            <span class="hero-eyebrow">HELLO, I'M</span>
+          </div>
+
+          <h1 class="hero-name hero-animate" style="animation-delay: 0.1s;">
+            Muhammad<br />Umer Nadeem
+          </h1>
+
+          <p class="hero-title hero-animate" style="animation-delay: 0.22s;" aria-label="Primary role">
+            Flutter Developer &amp; Software Engineer
+          </p>
+
+          <p class="hero-bio hero-animate mx-auto lg:mx-0" style="animation-delay: 0.34s;">
+            I build scalable, modern mobile applications using Flutter, Dart, Firebase, REST APIs and clean
+            architecture, while expanding my backend development skills with Spring Boot.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-3 justify-center lg:justify-start hero-animate"
+            style="animation-delay: 0.46s;">
+            <a href="#projects" class="btn-primary" aria-label="View my work">
+              View My Work <i class="fas fa-arrow-right text-xs" aria-hidden="true"></i>
+            </a>
+            <a href="#" id="cv-download" data-config="cv" class="btn-outline" download aria-label="Download CV">
+              <i class="fas fa-download text-sm" aria-hidden="true"></i> Download CV
+            </a>
+            <a href="#contact" class="btn-outline" aria-label="Contact me">
+              Contact Me
+            </a>
+          </div>
+
+          <!-- Social Links (subtle) -->
+          <div class="flex items-center gap-4 mt-8 justify-center lg:justify-start hero-animate"
+            style="animation-delay: 0.58s;">
+            <a data-config="github" href="#" target="_blank" rel="noopener noreferrer" class="footer-social"
+              aria-label="GitHub profile">
+              <i class="fab fa-github" aria-hidden="true"></i>
+            </a>
+            <a data-config="linkedin" href="#" target="_blank" rel="noopener noreferrer" class="footer-social"
+              aria-label="LinkedIn profile">
+              <i class="fab fa-linkedin-in" aria-hidden="true"></i>
+            </a>
+            <a data-config="email" href="#" class="footer-social" aria-label="Send email">
+              <i class="fas fa-envelope" aria-hidden="true"></i>
+            </a>
+          </div>
+
+        </div>
+
+        <!-- ── Right: Profile Image ───────────────────── -->
+        <div class="flex-shrink-0 hero-img-animate flex justify-center">
+          <div class="profile-wrapper">
+            <div class="profile-ring" aria-hidden="true"></div>
+            <div class="profile-ring-2" aria-hidden="true"></div>
+            <div class="profile-img-container">
+              <img id="profile-image" src="assets/images/profile/photo.jpg" alt="Muhammad Umer Nadeem profile photo"
+                loading="eager" />
+              <div id="profile-placeholder" class="hidden" aria-hidden="true">
+                <i class="fas fa-user" aria-hidden="true"></i>
+                <span>Place photo.jpg in<br />assets/images/profile/</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Scroll hint -->
+      <div class="absolute bottom-6 left-1/2 -translate-x-1/2 hidden lg:flex flex-col items-center gap-2 opacity-40"
+        aria-hidden="true">
+        <span class="text-xs" style="color:var(--text-muted);letter-spacing:0.1em;">SCROLL</span>
+        <div class="w-px h-10" style="background:linear-gradient(to bottom, var(--cyan), transparent)"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════
+       ABOUT
+  ══════════════════════════════════════════════════════ -->
+  <section id="about" class="section-wrapper" aria-label="About me">
+    <div class="section-divider"></div>
+    <div class="section-inner">
+      <div class="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+
+        <!-- Left: Text -->
+        <div>
+          <div class="section-badge animate-on-scroll">
+            <i class="fas fa-user-circle text-xs" aria-hidden="true"></i> About Me
+          </div>
+          <h2 class="section-heading animate-on-scroll" data-delay="60">
+            Building thoughtful digital experiences with modern technology.
+          </h2>
+          <div class="space-y-4 mt-4">
+            <p class="animate-on-scroll" style="color:var(--text-secondary);font-size:0.95rem;line-height:1.75;"
+              data-delay="120">
+              I'm a Software Engineer and Flutter Developer passionate about building modern,
+              scalable, and production-ready mobile applications. I enjoy turning ideas into
+              polished digital experiences with a strong focus on performance, usability, and clean code.
+            </p>
+
+            <p class="animate-on-scroll" style="color:var(--text-secondary);font-size:0.95rem;line-height:1.75;"
+              data-delay="180">
+              I specialise in Flutter and Dart, using Clean Architecture and modern state management
+              with Riverpod and BLoC to create maintainable and scalable applications. I work with
+              REST APIs, Firebase, authentication, databases, and third-party services to build
+              complete mobile solutions.
+            </p>
+
+            <p class="animate-on-scroll" style="color:var(--text-secondary);font-size:0.95rem;line-height:1.75;"
+              data-delay="240">
+              I'm also expanding into backend development with Spring Boot and Java, with the goal
+              of becoming a well-rounded full-stack mobile developer capable of building both
+              powerful mobile experiences and the backend systems that support them.
+            </p>
+          </div>
+
+          <!-- Key stats -->
+          <div class="flex flex-wrap gap-6 mt-8 animate-on-scroll" data-delay="300">
+            <div>
+              <div class="text-2xl font-extrabold font-display"
+                style="color:var(--text-accent);letter-spacing:-0.03em;">5+</div>
+              <div class="text-xs font-medium mt-1" style="color:var(--text-muted);">Projects Built</div>
+            </div>
+            <div class="w-px" style="background:var(--border-card)"></div>
+            <div>
+              <div class="text-2xl font-extrabold font-display"
+                style="color:var(--text-accent);letter-spacing:-0.03em;">2023</div>
+              <div class="text-xs font-medium mt-1" style="color:var(--text-muted);">Started Engineering</div>
+            </div>
+            <div class="w-px" style="background:var(--border-card)"></div>
+            <div>
+              <div class="text-2xl font-extrabold font-display"
+                style="color:var(--text-accent);letter-spacing:-0.03em;">2+</div>
+              <div class="text-xs font-medium mt-1" style="color:var(--text-muted);">Years with Flutter</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Cards -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div class="about-card animate-on-scroll" data-delay="80">
+            <div class="about-card-icon"><i class="fas fa-mobile-screen" aria-hidden="true"></i></div>
+            <div class="about-card-title">Flutter Development</div>
+            <div class="about-card-desc">Cross-platform mobile apps for Android & iOS with Material 3 and custom UI.
+            </div>
+          </div>
+          <div class="about-card animate-on-scroll" data-delay="140">
+            <div class="about-card-icon"><i class="fas fa-layer-group" aria-hidden="true"></i></div>
+            <div class="about-card-title">Clean Architecture</div>
+            <div class="about-card-desc">Maintainable, scalable project structures using Clean Architecture principles.
+            </div>
+          </div>
+          <div class="about-card animate-on-scroll" data-delay="200">
+            <div class="about-card-icon"><i class="fas fa-plug" aria-hidden="true"></i></div>
+            <div class="about-card-title">API Integration</div>
+            <div class="about-card-desc">REST API integration using Dio, Retrofit, and JSON serialization for
+              data-driven apps.</div>
+          </div>
+          <div class="about-card animate-on-scroll" data-delay="260">
+            <div class="about-card-icon"><i class="fas fa-fire" aria-hidden="true"></i></div>
+            <div class="about-card-title">Firebase</div>
+            <div class="about-card-desc">Firebase Authentication, Cloud Firestore, and real-time data integration.</div>
+          </div>
+          <div class="about-card animate-on-scroll sm:col-span-2" data-delay="320">
+            <div class="about-card-icon"><i class="fas fa-server" aria-hidden="true"></i></div>
+            <div class="about-card-title">Backend Development</div>
+            <div class="about-card-desc">Building REST APIs and backend services using Spring Boot and Java to support
+              mobile applications.</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════
+       SERVICES
+  ══════════════════════════════════════════════════════ -->
+  <section id="services" class="section-wrapper" aria-label="Services">
+    <div class="section-divider"></div>
+    <div class="absolute inset-0 bg-grid opacity-40 pointer-events-none" aria-hidden="true"></div>
+
+    <div class="section-inner relative z-10">
+
+      <!-- Header -->
+      <div class="text-center mb-14">
+        <div class="section-badge inline-flex animate-on-scroll">
+          <i class="fas fa-briefcase text-xs" aria-hidden="true"></i> Services
+        </div>
+        <h2 class="section-heading animate-on-scroll" data-delay="60">What I Can Build For You</h2>
+        <p class="section-subheading mx-auto animate-on-scroll" data-delay="120">
+          Building reliable, modern and scalable digital solutions tailored to real-world needs.
+        </p>
+      </div>
+
+      <!-- Services Grid (populated by JS) -->
+      <div id="services-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" aria-label="Services list">
+      </div>
+
+      <!-- Services CTA -->
+      <div class="services-cta-banner animate-on-scroll" data-delay="100">
+        <div class="relative z-10">
+          <h3 class="text-xl font-bold font-display mb-2" style="color:var(--text-primary)">Have a project in mind?</h3>
+          <p class="mb-6 text-sm" style="color:var(--text-secondary)">Let's discuss how I can help turn your idea into a
+            reliable application.</p>
+          <button id="services-cta-btn" class="btn-primary mx-auto" aria-label="Go to contact section">
+            Let's Work Together <i class="fas fa-arrow-right text-xs" aria-hidden="true"></i>
+          </button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════
+       WHAT I BUILD
+  ══════════════════════════════════════════════════════ -->
+  <section id="what-i-build" class="section-wrapper" aria-label="What I build">
+    <div class="section-divider"></div>
+    <div class="section-inner">
+
+      <div class="text-center mb-12">
+        <div class="section-badge inline-flex animate-on-scroll">
+          <i class="fas fa-code text-xs" aria-hidden="true"></i> Focus Areas
+        </div>
+        <h2 class="section-heading animate-on-scroll" data-delay="60">What I Build</h2>
+      </div>
+
+      <div id="what-i-build-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5"
+        aria-label="Focus areas list"></div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════
+       SKILLS + TECH STACK
+  ══════════════════════════════════════════════════════ -->
+  <section id="skills" class="section-wrapper" aria-label="Skills and tech stack">
+    <div class="section-divider"></div>
+    <div class="section-inner">
+
+      <!-- Section Header -->
+      <div class="text-center mb-14">
+        <div class="section-badge inline-flex animate-on-scroll">
+          <i class="fas fa-bolt text-xs" aria-hidden="true"></i> Expertise
+        </div>
+        <h2 class="section-heading animate-on-scroll" data-delay="60">Skills & Tech Stack</h2>
+        <p class="section-subheading mx-auto animate-on-scroll" data-delay="120">
+          The tools, technologies and practices I use to build production-quality applications.
+        </p>
+      </div>
+
+      <!-- Core Skills -->
+      <div class="mb-16">
+        <h3 class="text-sm font-bold uppercase tracking-widest mb-6 animate-on-scroll" style="color:var(--text-muted)">
+          Core Capabilities</h3>
+        <div id="core-skills-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3"
+          aria-label="Core skills"></div>
+      </div>
+
+      <!-- Tech Stack -->
+      <div class="mb-16">
+        <h3 class="text-sm font-bold uppercase tracking-widest mb-6 animate-on-scroll" style="color:var(--text-muted)">
+          Technology Stack</h3>
+        <div id="tech-stack-grid" class="grid gap-3"
+          style="grid-template-columns: repeat(auto-fill, minmax(110px, 1fr));" aria-label="Technology stack"></div>
+      </div>
+
+      <!-- Certifications -->
+      <div>
+        <h3 class="text-sm font-bold uppercase tracking-widest mb-2 animate-on-scroll" style="color:var(--text-muted)">
+          Certifications</h3>
+        <p class="animate-on-scroll mb-8" style="color:var(--text-muted);font-size:0.82rem;" data-delay="40">
+          Externally verified credentials — click "View Credential" to confirm on the issuer's official page.
+        </p>
+        <div id="certifications-grid" class="grid grid-cols-1 sm:grid-cols-2 gap-4" aria-label="Certifications"></div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════
+       PROJECTS
+  ══════════════════════════════════════════════════════ -->
+  <section id="projects" class="section-wrapper" aria-label="Featured projects">
+    <div class="section-divider"></div>
+    <div class="absolute inset-0 bg-dots opacity-50 pointer-events-none" aria-hidden="true"></div>
+    <div class="section-inner relative z-10">
+
+      <div class="text-center mb-14">
+        <div class="section-badge inline-flex animate-on-scroll">
+          <i class="fas fa-folder-open text-xs" aria-hidden="true"></i> Portfolio
+        </div>
+        <h2 class="section-heading animate-on-scroll" data-delay="60">Featured Projects</h2>
+        <p class="section-subheading mx-auto animate-on-scroll" data-delay="120">
+          Selected applications and systems I've built using modern development practices.
+        </p>
+      </div>
+
+      <!-- Projects Grid (populated by JS) -->
+      <div id="projects-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" aria-label="Project list">
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Project Modal -->
+  <div id="project-modal" class="modal-hidden" role="dialog" aria-modal="true" aria-label="Project details">
+    <div id="modal-content-wrapper">
+      <button class="modal-close" onclick="ProjectsManager.closeModal()" aria-label="Close project details">
+        <i class="fas fa-xmark" aria-hidden="true"></i>
+      </button>
+      <div id="modal-content"></div>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════════════════════════════
+       EXPERIENCE
+  ══════════════════════════════════════════════════════ -->
+  <section id="experience" class="section-wrapper" aria-label="Work experience">
+    <div class="section-divider"></div>
+    <div class="section-inner">
+
+      <div class="grid lg:grid-cols-5 gap-12 lg:gap-16">
+        <!-- Left: Heading -->
+        <div class="lg:col-span-2">
+          <div class="section-badge animate-on-scroll">
+            <i class="fas fa-briefcase text-xs" aria-hidden="true"></i> Experience
+          </div>
+          <h2 class="section-heading animate-on-scroll" data-delay="60">Work Experience</h2>
+          <p class="animate-on-scroll"
+            style="color:var(--text-secondary);font-size:0.95rem;line-height:1.75;margin-top:12px;" data-delay="120">
+            Real-world software development experience building production mobile applications.
+          </p>
+        </div>
+        <!-- Right: Timeline -->
+        <div class="lg:col-span-3">
+          <div class="timeline-wrapper">
+            <div id="experience-timeline" aria-label="Experience timeline"></div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════
+       EDUCATION
+  ══════════════════════════════════════════════════════ -->
+  <section id="education" class="section-wrapper" aria-label="Education">
+    <div class="section-divider"></div>
+    <div class="section-inner">
+
+      <div class="grid lg:grid-cols-5 gap-12 lg:gap-16">
+        <!-- Left: Heading -->
+        <div class="lg:col-span-2">
+          <div class="section-badge animate-on-scroll">
+            <i class="fas fa-graduation-cap text-xs" aria-hidden="true"></i> Education
+          </div>
+          <h2 class="section-heading animate-on-scroll" data-delay="60">Education</h2>
+          <p class="animate-on-scroll"
+            style="color:var(--text-secondary);font-size:0.95rem;line-height:1.75;margin-top:12px;" data-delay="120">
+            Formal engineering education providing strong fundamentals in software development and computer science.
+          </p>
+        </div>
+        <!-- Right: Timeline -->
+        <div class="lg:col-span-3">
+          <div class="timeline-wrapper">
+            <div id="education-timeline" aria-label="Education timeline"></div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════
+       CONTACT
+  ══════════════════════════════════════════════════════ -->
+  <section id="contact" class="section-wrapper" aria-label="Contact">
+    <div class="section-divider"></div>
+    <div class="absolute inset-0 bg-grid opacity-30 pointer-events-none" aria-hidden="true"></div>
+    <div class="glow-orb glow-orb-cyan absolute"
+      style="width:500px;height:500px;bottom:-100px;right:-80px;animation-duration:12s;" aria-hidden="true"></div>
+
+    <div class="section-inner relative z-10">
+
+      <!-- Header -->
+      <div class="text-center mb-14">
+        <div class="section-badge inline-flex animate-on-scroll">
+          <i class="fas fa-paper-plane text-xs" aria-hidden="true"></i> Contact
+        </div>
+        <h2 class="section-heading animate-on-scroll" data-delay="60">Let's Build Something Together</h2>
+        <p class="section-subheading mx-auto animate-on-scroll" data-delay="120">
+          Have a project, opportunity, or idea? I'd love to hear from you.
+        </p>
+      </div>
+
+      <div class="grid lg:grid-cols-2 gap-10 lg:gap-16">
+
+        <!-- Left: Contact Info -->
+        <div class="flex flex-col gap-6">
+          <div class="animate-on-scroll">
+            <h3 class="text-base font-bold mb-4 font-display" style="color:var(--text-primary)">Get In Touch</h3>
+            <div class="flex flex-col gap-3">
+              <a data-config="email" href="#" class="contact-info-card" aria-label="Send an email">
+                <div class="contact-icon"><i class="fas fa-envelope" aria-hidden="true"></i></div>
+                <div>
+                  <div class="contact-info-label">Email</div>
+                  <div class="contact-info-value" data-config="email-text">umernadeem@example.com</div>
+                </div>
+              </a>
+              <a data-config="github" href="#" target="_blank" rel="noopener noreferrer" class="contact-info-card"
+                aria-label="View GitHub profile">
+                <div class="contact-icon"><i class="fab fa-github" aria-hidden="true"></i></div>
+                <div>
+                  <div class="contact-info-label">GitHub</div>
+                  <div class="contact-info-value">github.com/flutter-umer</div>
+                </div>
+              </a>
+              <a data-config="linkedin" href="#" target="_blank" rel="noopener noreferrer" class="contact-info-card"
+                aria-label="View LinkedIn profile">
+                <div class="contact-icon"><i class="fab fa-linkedin-in" aria-hidden="true"></i></div>
+                <div>
+                  <div class="contact-info-label">LinkedIn</div>
+                  <div class="contact-info-value" id="linkedin-display">Muhammad Umer Nadeem</div>
+                </div>
+              </a>
+              <a href="https://wa.me/923231319047" target="_blank" rel="noopener noreferrer" class="contact-info-card"
+                aria-label="Chat on WhatsApp with +92 323 131 9047">
+                <div class="contact-icon"><i class="fab fa-whatsapp" aria-hidden="true"></i></div>
+                <div>
+                  <div class="contact-info-label">WhatsApp</div>
+                  <div class="contact-info-value">+92 323 131 9047</div>
+                </div>
+              </a>
+              <a href="tel:+923231319047" class="contact-info-card" aria-label="Call +92 323 131 9047">
+                <div class="contact-icon"><i class="fas fa-phone" aria-hidden="true"></i></div>
+                <div>
+                  <div class="contact-info-label">Phone</div>
+                  <div class="contact-info-value">+92 323 131 9047</div>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <!-- Quick links -->
+          <div class="flex flex-wrap gap-3 animate-on-scroll" data-delay="80">
+            <a data-config="email" href="#" class="btn-primary" aria-label="Send email">
+              <i class="fas fa-envelope text-sm" aria-hidden="true"></i> Email Me
+            </a>
+            <a data-config="github" href="#" target="_blank" rel="noopener noreferrer" class="btn-outline"
+              aria-label="View GitHub">
+              <i class="fab fa-github" aria-hidden="true"></i> GitHub
+            </a>
+          </div>
+        </div>
+
+        <!-- Right: Contact Form -->
+        <div class="animate-on-scroll" data-delay="100">
+          <h3 class="text-base font-bold mb-5 font-display" style="color:var(--text-primary)">Send a Message</h3>
+          <form id="contact-form" class="flex flex-col gap-4" novalidate aria-label="Contact form">
+            <div class="form-group">
+              <label for="form-name" class="form-label">Full Name</label>
+              <input type="text" id="form-name" name="name" class="form-input" placeholder="Your full name"
+                autocomplete="name" required aria-required="true" aria-describedby="form-name-error" />
+              <span class="form-error hidden" id="form-name-error" role="alert"></span>
+            </div>
+            <div class="form-group">
+              <label for="form-email" class="form-label">Email Address</label>
+              <input type="email" id="form-email" name="email" class="form-input" placeholder="your@email.com"
+                autocomplete="email" required aria-required="true" aria-describedby="form-email-error" />
+              <span class="form-error hidden" id="form-email-error" role="alert"></span>
+            </div>
+            <div class="form-group">
+              <label for="form-message" class="form-label">Message</label>
+              <textarea id="form-message" name="message" class="form-textarea" rows="5"
+                placeholder="Tell me about your project or opportunity..." required aria-required="true"
+                aria-describedby="form-message-error"></textarea>
+              <span class="form-error hidden" id="form-message-error" role="alert"></span>
+            </div>
+            <button type="submit" id="form-submit" class="btn-primary mt-1 justify-center" style="width:100%;"
+              aria-label="Submit contact form">
+              Send Message <i class="fas fa-paper-plane" aria-hidden="true"></i>
+            </button>
+          </form>
+          <div id="form-status" class="hidden mt-4" role="status" aria-live="polite"></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════
+       FOOTER
+  ══════════════════════════════════════════════════════ -->
+  <footer class="relative" style="background:var(--bg-surface);border-top:1px solid var(--border-subtle);"
+    aria-label="Footer">
+    <div class="max-w-7xl mx-auto px-5 lg:px-8 py-10">
+      <div class="flex flex-col sm:flex-row items-center justify-between gap-6">
+
+        <!-- Brand -->
+        <div class="text-center sm:text-left">
+          <div class="font-bold text-base font-display mb-1" style="color:var(--text-primary)">Muhammad Umer Nadeem
+          </div>
+          <div class="text-sm" style="color:var(--text-muted)">Flutter Developer &amp; Software Engineer</div>
+        </div>
+
+        <!-- Social Links -->
+        <div class="flex items-center gap-3">
+          <a data-config="github" href="#" target="_blank" rel="noopener noreferrer" class="footer-social"
+            aria-label="GitHub profile">
+            <i class="fab fa-github" aria-hidden="true"></i>
+          </a>
+          <a data-config="linkedin" href="#" target="_blank" rel="noopener noreferrer" class="footer-social"
+            aria-label="LinkedIn profile">
+            <i class="fab fa-linkedin-in" aria-hidden="true"></i>
+          </a>
+          <a data-config="email" href="#" class="footer-social" aria-label="Send email">
+            <i class="fas fa-envelope" aria-hidden="true"></i>
+          </a>
+        </div>
+
+        <!-- Copyright -->
+        <div class="text-xs text-center" style="color:var(--text-muted)">
+          &copy; 2026 Muhammad Umer Nadeem
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ── Back to Top ───────────────────────────────────── -->
+  <button id="back-to-top" aria-label="Scroll back to top">
+    <i class="fas fa-arrow-up" aria-hidden="true"></i>
+  </button>
+
+  <!-- ══════════════════════════════════════════════════════
+       SCRIPTS
+  ══════════════════════════════════════════════════════ -->
+  <script src="js/config.js"></script>
+  <script src="js/theme.js"></script>
+  <script src="js/nav.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/services.js"></script>
+  <script src="js/techstack.js"></script>
+  <script src="js/projects.js"></script>
+  <script src="js/main.js"></script>
+
+</body>
+
+</html>
