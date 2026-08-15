@@ -83,7 +83,7 @@ const TechStackManager = (() => {
     // Build icon HTML: prefer devicon class, fall back to Font Awesome
     const iconHtml = cert.iconClass
       ? `<i class="${cert.iconClass} cert-icon" aria-hidden="true" style="color:${cert.color}"></i>`
-      : `<i class="fas ${cert.faFallback} cert-icon" aria-hidden="true" style="color:${cert.color}"></i>`;
+      : `<i class="${cert.faPrefix ?? 'fas'} ${cert.faFallback} cert-icon" aria-hidden="true" style="color:${cert.color}"></i>`;
 
     // Issuer icon: small branded dot next to issuer name
     const issuerIconMap = {

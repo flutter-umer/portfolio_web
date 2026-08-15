@@ -280,10 +280,12 @@ const CONFIG = {
       title: "HackerRank Certified Software Engineer",
       issuer: "HackerRank",
       verificationUrl: "https://www.hackerrank.com/certificates/9b68a0df0f40",
-      // HackerRank brand icon via devicon; FA fallback for safety
-      iconClass: "devicon-hackerrank-plain",
-      faFallback: "fa-code",
-      color: "#2EC866"   // HackerRank green — used as accent tint only
+      // devicon-hackerrank-plain does NOT exist in Devicon v2.16.0.
+      // Font Awesome Free 6.5.2 includes fa-hackerrank under the Brands set.
+      iconClass: "",
+      faPrefix: "fab",
+      faFallback: "fa-hackerrank",
+      color: "#2EC866"   // HackerRank green
     },
     {
       title: "Flutter and Dart: Developing iOS, Android, and Mobile Apps",
