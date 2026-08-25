@@ -277,6 +277,15 @@ const CONFIG = {
   // ─── CERTIFICATIONS ───────────────────────────────────────
   certifications: [
     {
+      title: "Software Engineering Job Simulation",
+      issuer: "Forage",
+      verificationUrl: "https://www.theforage.com/completion-certificates/fgHAi6dLhpRsGKyyN/da2T3WZCbMAJD7bNB_fgHAi6dLhpRsGKyyN_6a8b2ff9806df61d2fc0ad4d_1787582824083_completion_certificate.pdf",
+      iconClass: "",
+      iconAsset: "assets/icons/forage.svg",
+      faFallback: "fa-briefcase",
+      color: "#8B5CF6"
+    },
+    {
       title: "HackerRank Certified Software Engineer",
       issuer: "HackerRank",
       verificationUrl: "https://www.hackerrank.com/certificates/9b68a0df0f40",
