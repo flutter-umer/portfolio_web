@@ -264,7 +264,7 @@ const CONFIG = {
     }
   ],
 
-  // ─── EDUCATION ────────────────────────────────────────────
+  // ─── EDUCATION ───────────────────────────────────────────
   education: [
     {
       degree: "BS Software Engineering",
