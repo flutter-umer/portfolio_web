@@ -3,8 +3,6 @@
  */
 
 const NavManager = (() => {
-  let lastScrollY = 0;
-
   const init = () => {
     initStickyNav();
     initHamburger();
@@ -24,7 +22,6 @@ const NavManager = (() => {
       } else {
         nav.classList.remove("nav-scrolled");
       }
-      lastScrollY = scrollY;
     };
 
     window.addEventListener("scroll", onScroll, { passive: true });

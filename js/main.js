@@ -31,7 +31,15 @@ document.addEventListener("DOMContentLoaded", () => {
 // ── Populate personal data from CONFIG ──────────────────
 function populatePersonalData() {
   // Name fields
-  document.querySelectorAll("[data-config='name']").forEach(el => el.textContent = CONFIG.name);
+  document.querySelectorAll("[data-config='name']").forEach(el => {
+    if (el.classList.contains("hero-name")) {
+      const parts = CONFIG.name.split(" ");
+      const first = parts.shift() || "";
+      el.innerHTML = `${first} <span class="hero-name-highlight">${parts.join(" ")}</span>`;
+    } else {
+      el.textContent = CONFIG.name;
+    }
+  });
   document.querySelectorAll("[data-config='shortName']").forEach(el => el.textContent = CONFIG.shortName);
   document.querySelectorAll("[data-config='title']").forEach(el => el.textContent = CONFIG.title);
   document.querySelectorAll("[data-config='subtitle']").forEach(el => el.textContent = CONFIG.subtitle);
@@ -80,7 +88,7 @@ function populatePersonalData() {
   if (expContainer && CONFIG.experience) {
     CONFIG.experience.forEach((exp, i) => {
       const responsibilities = exp.responsibilities
-        ? exp.responsibilities.map(r => `<li class="timeline-resp-item"><i class="fas fa-angle-right text-cyan-400 mr-2 text-xs"></i>${r}</li>`).join("")
+        ? exp.responsibilities.map(r => `<li class="timeline-resp-item"><i class="fas fa-angle-right timeline-resp-icon" aria-hidden="true"></i>${r}</li>`).join("")
         : "";
       const item = document.createElement("div");
       item.className = "timeline-item animate-on-scroll";
@@ -185,10 +193,10 @@ function initContactForm() {
     setTimeout(() => {
       formStatus.innerHTML = `
         <div class="form-success-msg">
-          <i class="fas fa-circle-info text-cyan-400 text-xl"></i>
+          <i class="fas fa-circle-info form-success-icon" aria-hidden="true"></i>
           <div>
             <p class="font-semibold mb-1">Message received — almost!</p>
-            <p class="text-sm opacity-80">This form is currently frontend-only. To send your message directly, email me at <a href="mailto:${CONFIG.email}" class="text-cyan-400 hover:underline">${CONFIG.email}</a>. Backend email integration can be added on request.</p>
+            <p class="text-sm opacity-90">This form is currently frontend-only. To send your message directly, email me at <a href="mailto:${CONFIG.email}" class="form-success-link">${CONFIG.email}</a>. Backend email integration can be added on request.</p>
           </div>
         </div>
       `;

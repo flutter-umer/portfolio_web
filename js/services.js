@@ -30,15 +30,17 @@ const ServicesManager = (() => {
 
     card.innerHTML = `
       <div class="service-card-inner">
-        <div class="service-icon-wrapper">
-          <i class="${service.iconFamily} ${service.icon} service-icon"></i>
+        <div class="service-card-top">
+          <div class="service-icon-wrapper">
+            <i class="${service.iconFamily} ${service.icon} service-icon" aria-hidden="true"></i>
+          </div>
+          <span class="service-category-badge">${service.category}</span>
         </div>
-        <span class="service-category-badge">${service.category}</span>
         <h3 class="service-title">${service.title}</h3>
         <p class="service-desc">${service.description}</p>
         <div class="service-capabilities">${capabilityTags}</div>
         <a href="#contact" class="service-cta">
-          Discuss a Project <i class="fas fa-arrow-right ml-1 text-xs"></i>
+          Discuss a Project <i class="fas fa-arrow-right text-xs" aria-hidden="true"></i>
         </a>
       </div>
     `;

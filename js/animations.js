@@ -43,6 +43,14 @@ const AnimationManager = (() => {
 
   // ── Scroll Animations ────────────────────────────────────
   const initScrollAnimations = () => {
+    const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (prefersReducedMotion) {
+      document.querySelectorAll(".animate-on-scroll").forEach((el) => {
+        el.classList.add("is-visible");
+      });
+      return;
+    }
+
     const observer = new IntersectionObserver((entries) => {
       entries.forEach((entry) => {
         if (entry.isIntersecting) {

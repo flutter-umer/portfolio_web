@@ -13,11 +13,11 @@ const CONFIG = {
   // ─── PERSONAL INFORMATION ────────────────────────────────
   name: "Muhammad Umer Nadeem",
   shortName: "Muhammad Umer Nadeem",
-  title: "Flutter Developer & Software Engineer",
-  subtitle: "Full-Stack Mobile Developer",
+  title: "Full-Stack Software Engineer & Mobile Developer",
+  subtitle: "Flutter · Java & Spring Boot · Clean Architecture",
   email: "flutter.umer@gmail.com", // ← Replace with your actual email
 
-  bio: "I build scalable, modern mobile applications using Flutter, Dart, Firebase, REST APIs and clean architecture, while expanding my backend development skills with Spring Boot.",
+  bio: "I build scalable, modern mobile and full-stack applications using Flutter, Dart, Java, Spring Boot, REST APIs, Firebase, SQL, and Clean Architecture.",
 
   profileImage: "assets/images/profile/photo.png",
   cvPath: "assets/cv/resume.pdf", // ← Place your CV here
@@ -283,7 +283,7 @@ const CONFIG = {
       iconClass: "",
       iconAsset: "assets/icons/forage.svg",
       faFallback: "fa-briefcase",
-      color: "#8B5CF6"
+      color: "#FF6D00"
     },
     {
       title: "HackerRank Certified Software Engineer",
@@ -294,7 +294,7 @@ const CONFIG = {
       iconClass: "",
       faPrefix: "fab",
       faFallback: "fa-hackerrank",
-      color: "#2EC866"   // HackerRank green
+      color: "#FF8500"
     },
     {
       title: "Flutter and Dart: Developing iOS, Android, and Mobile Apps",
@@ -302,7 +302,7 @@ const CONFIG = {
       verificationUrl: "https://coursera.org/verify/VTRU6HJU4UHB",
       iconClass: "devicon-flutter-plain",
       faFallback: "fa-mobile-screen",
-      color: "#54C5F8"   // Flutter blue
+      color: "#FF9F1C"
     },
     {
       title: "Mobile App Notifications, Databases, and Publishing",
@@ -310,7 +310,7 @@ const CONFIG = {
       verificationUrl: "https://coursera.org/verify/O88UIYN7XRYC",
       iconClass: "",
       faFallback: "fa-database",
-      color: "#E91E63"   // site accent
+      color: "#FFD166"
     },
     {
       title: "Google AI Essentials",
@@ -318,7 +318,7 @@ const CONFIG = {
       verificationUrl: "https://coursera.org/verify/specialization/P3MFHPAPN60C",
       iconClass: "devicon-google-plain",
       faFallback: "fa-brain",
-      color: "#4285F4"   // Google blue
+      color: "#FF6D00"
     }
   ]
 };
